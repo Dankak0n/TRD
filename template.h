@@ -68,6 +68,8 @@ void _debug(T first, Args... args) {
 auto minn(auto &x, const auto &y) { x = y < x ? y : x; }
 auto maxx(auto &x, const auto &y) { x = x < y ? y : x; }
 
+const int INF = 2000000007;
+
 template<class T>
 T sqrti(T x) {
     T r = sqrt(x);
