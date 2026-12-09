@@ -1,3 +1,4 @@
+#pragma once
 #include <bits/stdc++.h>
 #include <cassert>
 
@@ -66,12 +67,10 @@ void _debug(T first, Args... args) {
 auto minn(auto &x, const auto &y) { x = y < x ? y : x; }
 auto maxx(auto &x, const auto &y) { x = x < y ? y : x; }
 
-void Prec() {}
+void Prec();
+void Solve();
 
-void Solve() {
-}
-
-int32_t main() {
+int main() {
 #ifdef LOCAL
     freopen("input.txt", "r", stdin);
 #endif
