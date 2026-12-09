@@ -67,6 +67,14 @@ void _debug(T first, Args... args) {
 auto minn(auto &x, const auto &y) { x = y < x ? y : x; }
 auto maxx(auto &x, const auto &y) { x = x < y ? y : x; }
 
+template<class T>
+T sqrti(T x) {
+    T r = sqrt(x);
+    while (r * r < x) r++;
+    while (r * r > x) r--;
+    re r;
+}
+
 void Prec();
 void Solve();
 
