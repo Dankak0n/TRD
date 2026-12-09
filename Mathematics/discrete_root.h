@@ -5,7 +5,7 @@
 
 int generate(int m) {
     int phi = m-1;
-    V<pii> fact = prime_fact(phi);
+    vii fact = prime_fact(phi);
     rep(g,2,m+1) {
         bool ok = 1;
         for (const pii& p : fact)
@@ -20,7 +20,7 @@ vi root(int a, int k, int m = MOD, int g = -1) {
     if (!a) re {0};
     if (g == -1) g = generate(m);
     int phi = m-1, sq = sqrti(m) + 1;
-    V<pii> dec(sq);
+    vii dec(sq);
     f0r(i,sq)
         dec[i] = {bpow(g, mul((i+1)*sq, k, phi), m), i+1};
     sort(all(dec));

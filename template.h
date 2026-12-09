@@ -28,6 +28,7 @@
 #define P pair
 #define pii P<int, int>
 #define pll P<ll, ll>
+#define vii V<pii>
 #define AR array
 
 using namespace std;

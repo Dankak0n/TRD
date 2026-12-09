@@ -8,7 +8,7 @@ void precalc_primes(int max) {
     assert(max > 3);
     primes.clear();
     int r = sqrti(max);
-    V<pii> cp;
+    vii cp;
     V<bool> sieve(r+1);
     for (int i = 3; i <= r; i += 2) {
         if (sieve[i]) continue;
